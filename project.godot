@@ -11,8 +11,15 @@ config_version=5
 [application]
 
 config/name="ui-containers-video"
-config/features=PackedStringArray("4.1", "Forward Plus")
+config/features=PackedStringArray("4.0", "Forward Plus")
 config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
 
 [dotnet]
 
@@ -20,4 +27,5 @@ project/assembly_name="ui-containers-video"
 
 [gui]
 
+theme/custom="res://our_theme.tres"
 theme/default_font_multichannel_signed_distance_field=true
